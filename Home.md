@@ -7,5 +7,10 @@ Welcome to the **MD-playground** wiki! Here, you'll find all the information you
 - Supports **NVE** and **NVT** ensembles.
 - Enhanced sampling using **Metadynamics**.
 
-Navigate through the sidebar for more details!
+## Navigation:
+- [Getting Started](Getting-Started)
+- [Documentation](Documentation)
+- [Usage Examples](Usage-Examples)
+- [Tutorials](Tutorials)
+
 
