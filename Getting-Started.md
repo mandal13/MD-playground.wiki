@@ -5,7 +5,7 @@
    ```bash
    git clone https://github.com/mandal13/MD-playground.git
    cd MD-playground 
-```
+    ```
 
 ## Running Simulations
 1. To run a basic molecular dynamics simulation, use the following command:
